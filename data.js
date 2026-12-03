@@ -28,7 +28,7 @@ window.SITE = {
     { name: 'OpsMind Dashboard', text: 'Operations dashboard design system — data-dense, calm and interactive.', tag: 'Dashboard', colors: ['#1a1c1c', '#3031b6'] },
     { name: 'DRIP', text: 'Editorial fashion store with try-on and a 3D fitting room.', tag: 'E-commerce UI', image: 'shots/drip.png', url: 'https://dripivory.vercel.app', colors: ['#efeee6', '#1a1c1c'] },
     { name: 'WearShare', text: 'Warm, trustworthy marketplace for community clothing rentals.', tag: 'Marketplace UI', image: 'shots/wearshare.png', url: 'https://wearshare.qzz.io/', colors: ['#ffede6', '#ea6c11'] },
-    { name: 'Pluto Landing Page', text: 'A live planet, a desktop pet and a story told through scroll.', tag: 'Landing page', url: 'https://pluto.desktop-productivty.workers.dev/', colors: ['#e1e0ff', '#6f6ff0'] },
+    { name: 'Pluto Landing Page', text: 'A live planet, a desktop pet and a story told through scroll.', tag: 'Landing page', image: 'shots/pluto.png', url: 'https://pluto.desktop-productivty.workers.dev/', colors: ['#e1e0ff', '#6f6ff0'] },
     { name: 'Pluto In-App UI/UX', text: 'Notes, tasks, meetings and a companion pet in one calm desktop app.', tag: 'Product UI/UX', colors: ['#dae2ff', '#00419f'] },
   ],
 
