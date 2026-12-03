@@ -104,7 +104,7 @@ window.SITE = {
     { groups: ['Full-Stack', 'Cloud'], title: 'OpsMind', text: 'GCP monitoring & support portal: logs, incidents and cost insights with Gemini explanations.', cats: ['GCP', 'Design System'], repo: 'https://github.com/yokshith09/OpsMind--GCP', colors: ['#1a1c1c', '#3031b6'] },
     { groups: ['Full-Stack'], title: 'Collab Space', text: 'AI collaboration platform: validate ideas, generate PRDs and find teammates.', cats: ['AI', 'Live'], url: 'https://collab-space-teal.vercel.app/', colors: ['#e1e0ff', '#3031b6'] },
     { groups: ['AI'], title: 'PACT', text: 'Shared project memory and module contracts for developers and AI coding agents, with impact analysis and MCP integration. Building now.', cats: ['MCP', 'In progress'], repo: 'https://github.com/yokshith09/PACT', colors: ['#ffede6', '#3031b6'] },
-    { groups: ['Desktop'], title: 'Pluto', text: 'Local-first desktop productivity companion in Tauri v2 + React, with a desktop pet. Building now.', cats: ['Tauri', 'In progress'], repo: 'https://github.com/yokshith09/PLUTO-DESKTOP-PRODUCTIVITY-COMPANION', colors: ['#dae2ff', '#6f6ff0'] },
+    { groups: ['Desktop'], title: 'Pluto', text: 'Local-first desktop productivity companion in Tauri v2 + React, with a desktop pet. Building now.', cats: ['Tauri', 'Live'], url: 'https://pluto.desktop-productivty.workers.dev/', repo: 'https://github.com/yokshith09/PLUTO-DESKTOP-PRODUCTIVITY-COMPANION', colors: ['#dae2ff', '#6f6ff0'] },
     { groups: ['Desktop', 'Hackathons'], title: 'Pluto Voice', text: 'Voice-driven desktop companion in Rust, built for the Gnani.ai Hackathon.', cats: ['Rust', 'Gnani.ai'], repo: 'https://github.com/yokshith09/PLUTO-VOICE', colors: ['#e1e0ff', '#3031b6'] },
     // Machine Learning
     { groups: ['Machine Learning'], id: 'weedplucker', title: 'WeedPlucker', text: 'YOLOv8 weed segmentation (0.953 weed mAP@50) guiding a robot arm, on Raspberry Pi.', cats: ['YOLOv8', 'Edge AI'], colors: ['#b8ffb5', '#00530d'] },
@@ -143,7 +143,7 @@ window.SITE = {
     { name: 'Collab Space', text: 'AI collaboration platform: validate ideas, generate PRDs, find teammates and visualise architectures.', url: 'https://collab-space-teal.vercel.app/', metric: 'Live', tags: ['AI', 'Teams'], colors: ['#e1e0ff', '#3031b6'] },
   ],
   building: [
-    { name: 'Pluto — Desktop Productivity Companion', text: 'A local-first desktop companion for notes, tasks, meetings and daily work logs — with a desktop pet. Voice features in Rust.', tags: ['TypeScript', 'Rust', 'Local-first'], url: 'https://github.com/yokshith09/PLUTO-DESKTOP-PRODUCTIVITY-COMPANION' },
+    { name: 'Pluto — Desktop Productivity Companion', text: 'A local-first desktop companion for notes, tasks, meetings and daily work logs — with a desktop pet. Voice features in Rust.', tags: ['TypeScript', 'Rust', 'Local-first'], url: 'https://pluto.desktop-productivty.workers.dev/' },
     { name: 'PACT — Project Intelligence & Contracts', text: 'A developer tool where humans and AI coding agents share structured project memory and agree on module contracts: dependency and ownership tracking, contract-change impact analysis, implementation verification, and MCP integration. Goal: less context loss and fewer integration failures in AI-assisted teams.', tags: ['MCP', 'AI Agents', 'Dev Tools'], url: 'https://github.com/yokshith09/PACT' },
   ],
 
