@@ -225,7 +225,7 @@ function home() {
       ${b.progress != null ? `<div class="prog"><span>Progress${b.eta ? ' · ETA ' + esc(b.eta) : ''}</span><b>${b.progress}%</b></div><div class="pbar"><i data-w="${b.progress}"></i></div>` : ''}
       ${b.tasks ? `<ul class="tasks">${b.tasks.map(([t, d]) => `<li class="${d ? 'done' : ''}">${esc(t)}</li>`).join('')}</ul>` : ''}
       ${b.tags ? `<div class="tags">${b.tags.map(t => `<span>${esc(t)}</span>`).join('')}</div>` : ''}
-      ${b.url ? `<p style="margin:18px 0 0"><a href="${esc(b.url)}" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">View on GitHub ↗</a></p>` : ''}</div>`).join('')}</div>
+      ${b.url || b.repo ? `<p style="margin:18px 0 0;display:flex;gap:18px;flex-wrap:wrap">${b.url ? `<a href="${esc(b.url)}" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">${esc(b.urlLabel || (/github\.com/i.test(b.url) ? 'View on GitHub' : 'Live site'))} ↗</a>` : ''}${b.repo ? `<a href="${esc(b.repo)}" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">View on GitHub ↗</a>` : ''}</p>` : ''}</div>`).join('')}</div>
   </div></div></section>
 
   <section class="faq"><div class="frame"><div class="inner"><div class="faq-wrap">
@@ -291,7 +291,7 @@ function project() {
   return `${nav()}
   <section id="top"><div class="frame"><div class="inner">
     <div class="cs-head"><h1 class="split">${esc(p.title)}</h1><p class="rv">${esc(p.summary)}</p>
-      ${p.url || p.repo ? `<div class="rv" style="display:flex;gap:12px;margin:-14px 0 34px;flex-wrap:wrap">${p.url ? `<a class="btn" href="${esc(p.url)}" target="_blank" rel="noopener">View live ${ARROW}</a>` : ''}${p.repo ? `<a class="btn" href="${esc(p.repo)}" target="_blank" rel="noopener">View code ${ARROW}</a>` : ''}</div>` : ''}
+      ${p.url || p.repo ? `<div class="rv" style="display:flex;gap:12px;margin:-14px 0 34px;flex-wrap:wrap">${p.url ? `<a class="btn" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.urlLabel || 'View live')} ${ARROW}</a>` : ''}${p.repo ? `<a class="btn" href="${esc(p.repo)}" target="_blank" rel="noopener">View code ${ARROW}</a>` : ''}</div>` : ''}
       <div class="cs-meta rv">${[['Role', p.role], ['Duration', p.duration], ['Tools', p.tools], ['Team', p.team]].map(([k, v]) => `<div><span class="label">${k}</span><b>${esc(v)}</b></div>`).join('')}</div></div>
     <div class="cs-hero rv">${thumb(p)}</div>
     <div class="cs-body"><aside class="toc"><span class="label">Table of content</span>${p.sections.map(s => `<a href="#${slug(s.title)}">${esc(s.title)}</a>`).join('')}</aside>

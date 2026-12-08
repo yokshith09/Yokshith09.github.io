@@ -74,7 +74,7 @@ window.SITE = {
   projects: [
     { id: 'passwordpal', title: 'PasswordPal — Zero-Knowledge Password Manager', summary: 'A cross-platform desktop app where the server never sees your plaintext passwords — everything is encrypted on your device first.',
       tags: ['Security', 'Desktop'], duration: 'Personal project', role: 'Full-stack & DevOps', tools: 'React, TypeScript, Tauri, Rust, Node.js, Supabase', team: 'Solo',
-      colors: ['#dae2ff', '#3031b6'], type: 'desktop',
+      colors: ['#dae2ff', '#3031b6'], type: 'desktop', repo: 'https://github.com/yokshith09/PasswordPal_Frontend',
       stats: [{ n: 34, plus: false, label: 'Automated Tests' }, { n: 3, plus: false, label: 'Operating Systems' }, { n: 256, plus: false, label: 'Bit AES-GCM' }],
       sections: [
         { title: 'Project Overview', body: ['PasswordPal is a zero-knowledge password manager: the encrypted vault is never decrypted on the server.', 'Frontend in React + TypeScript on Tauri (Rust); backend in Node.js + Express with Supabase (PostgreSQL).'] },
@@ -86,7 +86,7 @@ window.SITE = {
       ] },
     { id: 'supplyshock', title: 'SupplyShock — Multi-Agent Supply-Chain AI', summary: 'A multi-agent system that detects supply-chain disruptions, analyses supplier exposure, recommends recovery strategies and executes approved actions.',
       tags: ['Agentic AI', 'Fetchathon 3.0'], duration: 'Hackathon', role: 'AI Engineer', tools: 'Python, Fetch.ai uAgents', team: 'Team',
-      colors: ['#ffede6', '#ea6c11'], type: 'desktop', chart: 'bars', repo: 'https://github.com/yokshith09/SupplyShock-FETCHATHON-3.0',
+      colors: ['#ffede6', '#ea6c11'], type: 'desktop', chart: 'bars', url: 'https://agentverse.ai/agents/details/agent1qgt7x0cakv0htfapv9yecj8mqw28jsyramh03aqztfquzlavcadc7nczfdz/profile', urlLabel: 'View on Agentverse', repo: 'https://github.com/yokshith09/SupplyShock-FETCHATHON-3.0',
       sections: [
         { title: 'Project Overview', body: ['Built for Fetchathon 3.0: a team of cooperating agents that manage supply-chain disruption end to end.'] },
         { title: 'Problem Statement', callout: true, body: ['When a supplier fails, teams lose time working out who is exposed and what to do next.'] },
@@ -94,7 +94,7 @@ window.SITE = {
       ] },
     { id: 'drip', title: 'DRIP — AI 3D Virtual Try-On', summary: 'A fashion e-commerce platform with AI virtual try-on, AI stylist chat, personalised recommendations and a 3D fitting room.',
       tags: ['AI', 'E-commerce', 'Live'], duration: 'Live product', role: 'Full-stack Developer', tools: 'TypeScript, React', team: 'Solo',
-      colors: ['#f4f3ee', '#1a1c1c'], type: 'desktop', image: 'shots/drip.png', url: 'https://dripivory.vercel.app',
+      colors: ['#f4f3ee', '#1a1c1c'], type: 'desktop', image: 'shots/drip.png', url: 'https://dripivory.vercel.app', repo: 'https://github.com/yokshith09/DRIP-3D-AI-VIRTUAL-TRY-ON-WEB',
       sections: [
         { title: 'Project Overview', body: ['DRIP makes online clothes shopping interactive: try garments on virtually before buying.'] },
         { title: 'Features', list: ['AI virtual try-on', 'AI chatbot stylist', 'Personalised style recommendations', '3D fitting room using structural garment data'], body: [] },
@@ -110,7 +110,7 @@ window.SITE = {
       ] },
     { id: 'jobhunter', title: 'Job Hunter: AI Agent Skill for Job Search and Tailored Resumes', summary: 'A portable AI agent skill that finds jobs, scores them against my profile, and builds a tailored one-page LaTeX resume for each job I approve. Works with Claude Code, Antigravity, Gemini CLI and other agents that support Agent Skills.',
       tags: ['AI Agents', 'Developer Tools'], duration: 'Personal project', role: 'Builder', tools: 'Python (stdlib only), Agent Skills (SKILL.md), LaTeX + Tectonic, HTML/JS dashboard', team: 'Solo',
-      colors: ['#e1e0ff', '#3031b6'], type: 'desktop', repo: 'https://github.com/yokshith09/JOB-SEARCH-SKILL',
+      colors: ['#e1e0ff', '#3031b6'], type: 'desktop', repo: 'https://github.com/yokshith09/JOB-SEARCH--AGENT-SKILL',
       sections: [
         { title: 'Project Overview', body: ['Job Hunter is an Agent Skill: a folder with a SKILL.md that any compatible coding agent can load. It runs the whole job search loop, from finding postings to a compiled, tailored resume.'],
           list: ['Pulls live postings from company career APIs (Greenhouse, Lever, Ashby) and job boards; dedupes by normalised URL so a listing is never shown twice.', 'Scores each job 0 to 100 with eligibility gates, a "why it fits" summary and honest skill gaps.'] },
@@ -137,11 +137,13 @@ window.SITE = {
     { groups: ['Desktop', 'Hackathons'], title: 'Pluto Voice', text: 'Voice-driven desktop companion in Rust, built for the Gnani.ai Hackathon.', cats: ['Rust', 'Gnani.ai'], repo: 'https://github.com/yokshith09/PLUTO-VOICE', colors: ['#e1e0ff', '#3031b6'] },
     // Machine Learning
     { groups: ['Machine Learning'], id: 'weedplucker', title: 'WeedPlucker', text: 'YOLOv8 weed segmentation (0.953 weed mAP@50) guiding a robot arm, on Raspberry Pi.', cats: ['YOLOv8', 'Edge AI'], colors: ['#b8ffb5', '#00530d'] },
+    { groups: ['Machine Learning'], title: 'EdgeEYE', text: 'Traffic cone, barrier & stop-sign detector (0.791 mAP50) with camera-geometry distance estimation and TensorRT/OpenVINO edge optimization (145 FPS GPU / 35 FPS CPU).', cats: ['Computer Vision', 'Edge AI'], repo: 'https://github.com/yokshith09/EdgeEYE', colors: ['#ffdf92', '#1a1c1c'] },
     { groups: ['Machine Learning'], title: 'Cauliflower Segmentation', text: 'YOLOv8n-seg model for precise cauliflower detection and instance segmentation.', cats: ['YOLOv8', 'Vision'], repo: 'https://github.com/yokshith09/cauliflower_detection', colors: ['#efeee6', '#594400'] },
     { groups: ['Machine Learning'], title: 'Diabetic Retinopathy Detection', text: 'Deep learning on retinal images to detect diabetic retinopathy.', cats: ['Medical AI', 'CNN'], repo: 'https://github.com/yokshith09/Advanced-Diabetic-Retinopathy-Detection', colors: ['#b8ffb5', '#00a825'] },
     { groups: ['Machine Learning'], title: 'Fake Currency Detection', text: 'LBP texture features and a Random Forest classifier: 77% accuracy.', cats: ['Image Processing'], repo: 'https://github.com/yokshith09/FAKE-CURRENCY-DETECTION-USING-MACHINE-LEARNING-AND-IMAGE-PROCESSING-TECHNIQUES', colors: ['#ffdf92', '#594400'] },
     // Full-Stack
     { groups: ['Desktop'], id: 'passwordpal', title: 'PasswordPal', text: 'Zero-knowledge password manager: AES-256-GCM, Argon2id, TOTP MFA, 34 tests, CI/CD.', cats: ['Tauri', 'Security'], colors: ['#dae2ff', '#3031b6'] },
+    { groups: ['Full-Stack', 'Hackathons'], title: 'Annapoorna Link', text: 'Bilingual (English & Telugu) surplus-food rescue PWA for Hyderabad — live matching, volunteer pickup tracking and 253 tests. Built at ACE Builders Hackathon.', cats: ['React', 'Live'], image: 'shots/annapoorna.jpg', url: 'https://annapoorna-link.vercel.app/', repo: 'https://github.com/yokshith09/Annapoorna_Link', colors: ['#ffede6', '#164f2e'] },
     { groups: ['Full-Stack'], title: 'WearShare', text: 'P2P fashion rental marketplace: OTP auth, Razorpay, Groq/Gemini assistant with pgvector.', cats: ['Next.js', 'Live'], image: 'shots/wearshare.png', url: 'https://wearshare.qzz.io/', colors: ['#ffede6', '#ea6c11'] },
     { groups: ['Full-Stack'], title: 'Secure Travel Itinerary', text: 'Flask + MongoDB app with MFA, RBAC, AES-256 and RSA-2048 signatures.', cats: ['Flask', 'Security'], url: 'https://secured-travel-iternary.vercel.app', colors: ['#dae2ff', '#3031b6'] },
     { groups: ['Full-Stack'], title: 'Student Performance Tracker', text: 'Flask app to manage students, track grades and generate reports.', cats: ['Flask', 'Live'], url: 'https://student-performance-tracker-3sil.onrender.com', colors: ['#e1e0ff', '#3031b6'] },
@@ -170,10 +172,11 @@ window.SITE = {
     { name: 'DRIP', text: 'AI fashion store with virtual try-on, an AI stylist and a 3D fitting room.', url: 'https://dripivory.vercel.app', image: 'shots/drip.png', metric: 'Live', tags: ['AI', 'E-commerce'], colors: ['#efeee6', '#1a1c1c'] },
     { name: 'WearShare', text: 'Peer-to-peer rental marketplace for premium ethnic and occasion wear.', url: 'https://wearshare.qzz.io/', image: 'shots/wearshare.png', metric: 'Live', tags: ['Next.js', 'Supabase', 'Razorpay'], colors: ['#ffede6', '#ea6c11'] },
     { name: 'Collab Space', text: 'AI collaboration platform: validate ideas, generate PRDs, find teammates and visualise architectures.', url: 'https://collab-space-teal.vercel.app/', metric: 'Live', tags: ['AI', 'Teams'], colors: ['#e1e0ff', '#3031b6'] },
+    { name: 'Annapoorna Link', text: 'Bilingual (English & Telugu) surplus-food rescue PWA connecting caterers, kitchens and volunteers with live delivery status.', url: 'https://annapoorna-link.vercel.app/', image: 'shots/annapoorna.jpg', metric: 'Live', tags: ['React', 'Express', 'PWA'], colors: ['#ffede6', '#164f2e'] },
   ],
   building: [
-    { name: 'Pluto — Desktop Productivity Companion', text: 'A local-first desktop companion for notes, tasks, meetings and daily work logs — with a desktop pet. Voice features in Rust.', tags: ['TypeScript', 'Rust', 'Local-first'], url: 'https://pluto.desktop-productivty.workers.dev/' },
-    { name: 'PACT — Project Intelligence & Contracts', text: 'A developer tool where humans and AI coding agents share structured project memory and agree on module contracts: dependency and ownership tracking, contract-change impact analysis, implementation verification, and MCP integration. Goal: less context loss and fewer integration failures in AI-assisted teams.', tags: ['MCP', 'AI Agents', 'Dev Tools'], url: 'https://github.com/yokshith09/PACT' },
+    { name: 'Pluto — Desktop Productivity Companion', text: 'A local-first desktop companion for notes, tasks, meetings and daily work logs — with a desktop pet. Voice features in Rust.', tags: ['TypeScript', 'Rust', 'Local-first'], url: 'https://pluto.desktop-productivty.workers.dev/', repo: 'https://github.com/yokshith09/PLUTO-DESKTOP-PRODUCTIVITY-COMPANION' },
+    { name: 'PACT — Project Intelligence & Contracts', text: 'A developer tool where humans and AI coding agents share structured project memory and agree on module contracts: dependency and ownership tracking, contract-change impact analysis, implementation verification, and MCP integration. Goal: less context loss and fewer integration failures in AI-assisted teams.', tags: ['MCP', 'AI Agents', 'Dev Tools'], repo: 'https://github.com/yokshith09/PACT' },
   ],
 
   /* slug = icon name on simpleicons.org */
