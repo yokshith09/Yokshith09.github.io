@@ -19,7 +19,36 @@ window.SITE = {
     { n: 2,  plus: false, label: 'Hackathon Wins' },
     { n: 10, plus: true,  label: 'Live Apps' },
   ],
-  highlight: { n: 2, plus: false, label: 'Internships', title: 'AI & Business, Both Sides', text: 'AI Development at SurgeX Digital; Business Development at Franco Rugs.' },
+  highlight: {
+    n: 2, plus: false, label: 'Internships',
+    title: 'AI & Business, Both Sides',
+    text: 'AI Development at SurgeX Digital (ThreadSpot); Business Development at Franco Rugs.',
+    link: { label: 'threadspot.in', url: 'https://threadspot.in/' },
+  },
+  achievements: [
+    {
+      badge: 'Winner · Best Agentverse Deployment',
+      title: 'Fetch-A-Thon 3.0',
+      org: 'Fetch.ai Innovation Lab · Team CREED',
+      time: '2026',
+      project: 'SupplyShock',
+      text: 'Built a multi-agent supply-chain disruption system with Fetch.ai uAgents and ASI-One that detects risk signals, analyses supplier exposure, and executes approved recovery actions.',
+      url: 'project.html?id=supplyshock',
+      urlLabel: 'Case study',
+      color: ['#ffede6', '#ea6c11'],
+    },
+    {
+      badge: '2nd Place · Manufacturing & Industry 4.0',
+      title: 'NitroStack 24-Hour Agentic AI Hackathon',
+      org: 'NitroStack × Amrita University · Team CREED',
+      time: 'Jul 2026',
+      project: 'SymBioForge',
+      text: 'Placed 2nd in the Manufacturing & Industry 4.0 track for an industrial symbiosis multi-agent and MCP platform with live swarm workflows.',
+      url: 'https://sym-bio-forge.vercel.app/',
+      urlLabel: 'Live site',
+      color: ['#ffdf92', '#ea6c11'],
+    },
+  ],
   shipped: { n: 30, plus: true },
   marquee: ['Machine Learning', 'Computer Vision', 'Agentic AI', 'Full-Stack Dev', 'Edge AI', 'Design Systems', 'Entrepreneurship'],
 
@@ -177,7 +206,7 @@ window.SITE = {
   about: {
     bio: "I'm a Computer Science undergraduate at Amrita Vishwa Vidyapeetham (graduating 2027) building across AI agents, LLM applications, machine learning, computer vision and full-stack development. I ship working products with FastAPI, PostgreSQL and cloud services, and I measure them: agents and models judged on task success, reliability, cost and latency. My work ranges from AgentArena, a benchmarking platform for AI agents, to WeedPlucker's YOLOv8 segmentation on a Raspberry Pi, to live products like WearShare and DRIP. I won Fetch-A-Thon 3.0 and placed 2nd at the NitroStack Agentic AI Hackathon. I love designing interactive, beautiful systems (dashboards, landing pages, in-app UI/UX), and I'm driven by entrepreneurship: my goal is to build products into businesses. Outside tech I'm an NSS volunteer, and I play cricket and act.",
     experience: [
-      { company: 'SurgeX Digital', role: 'AI Development Intern · AI-assisted lead generation', from: 'Aug 2026', to: 'Sep 2026', color: ['#dae2ff', '#3031b6'] },
+      { company: 'SurgeX Digital', role: 'AI Development Intern · ThreadSpot (AI-assisted lead intelligence)', from: 'Aug 2026', to: 'Sep 2026', url: 'https://threadspot.in/', urlLabel: 'threadspot.in', color: ['#dae2ff', '#3031b6'] },
       { company: 'Franco Rugs', role: 'Business Development Intern · Bhadohi / Remote', from: 'Nov 2025', to: 'May 2026', color: ['#ffede6', '#e32e25'] },
       { company: 'National Service Scheme', role: 'Volunteer · Social Services', from: 'Oct 2024', to: 'Present', color: ['#b8ffb5', '#00530d'] },
     ],

@@ -7,6 +7,7 @@ const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [..
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const dup = h => h + h;
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const extAttr = u => /^https?:/.test(u) ? ' target="_blank" rel="noopener"' : '';
 const ARROW = '<svg viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></svg>';
 const CUR = (label, cls = '') => `<div class="cur-tag ${cls}"><svg viewBox="0 0 24 24"><path d="M3 2l7.5 19 2.6-7.9L21 10.5z" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg><b>${label}</b></div>`;
 
@@ -189,7 +190,7 @@ function home() {
       <div class="bx peach rv" style="--d:.2s"><div class="lift"><h3>Craftsmanship</h3><p>${esc(S.craftLine)}</p></div></div>
       <div class="bx rv" style="--d:.1s"><div class="label">Experience</div>
         <div class="exp-years"><svg viewBox="0 0 80 150">${laurel()}</svg><div><strong>${odo(yrs.n, yrs.plus)}</strong><span class="y">${esc(yrs.label)}</span></div><svg viewBox="0 0 80 150" style="transform:scaleX(-1)">${laurel()}</svg></div>
-        <h3 style="margin-bottom:12px">${esc(yrs.title)}</h3><p>${esc(yrs.text)}</p></div>
+        <h3 style="margin-bottom:12px">${esc(yrs.title)}</h3><p>${esc(yrs.text)}</p>${yrs.link ? `<a class="cred" href="${esc(yrs.link.url)}"${extAttr(yrs.link.url)}>${esc(yrs.link.label)} ↗</a>` : ''}</div>
       <div class="bx col3 rv" style="--d:.2s">
         <div><div class="label">Collaboration</div><h3 style="margin:12px 0 6px">Cross-functional Workflow</h3><p>Working closely with product and engineering teams.</p>
           <div class="collab-area">${CUR('You', 'c1')}${CUR(esc(S.name), 'c2')}</div></div>
@@ -199,6 +200,18 @@ function home() {
       <div class="bx process rv" style="--d:.1s"><div class="label">My Design Process</div>
         <div class="steps">${S.process.map((p, i) => `<div class="step" style="--d:${.2 + i * .55}s"><b><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg></b>${esc(p)}</div>`).join('')}</div></div>
     </div>
+  </div></div></section>
+
+  <section class="achievements" id="achievements"><div class="frame"><div class="inner">
+    <div class="ach-head"><div><div class="kicker rv">Achievements</div><h2 class="h2 split">Hackathon Wins</h2></div>
+      <p class="rv">Competition builds shipped under tight deadlines with Team CREED.</p></div>
+    <div class="ach-grid">${S.achievements.map((a, i) => `<article class="ach-card rv" style="--d:${i * .12}s;--a:${a.color[0]};--b:${a.color[1]}">
+      <div class="ach-top"><span class="ach-badge">${esc(a.badge)}</span><span class="ach-time">${esc(a.time)}</span></div>
+      <h3>${esc(a.title)}</h3>
+      <div class="ach-org">${esc(a.org)}</div>
+      <p>${esc(a.text)}</p>
+      <div class="ach-foot"><div class="chips"><span>${esc(a.project)}</span></div>${a.url ? `<a class="cred" href="${esc(a.url)}"${extAttr(a.url)}>${esc(a.urlLabel || 'View')} ↗</a>` : ''}</div>
+    </article>`).join('')}</div>
   </div></div></section>
 
   <section class="live" id="live"><div class="frame"><div class="inner">
@@ -248,8 +261,9 @@ function works() {
 /* ---------- ABOUT PAGE ---------- */
 function about() {
   const A = S.about, initial = s => esc(s.trim()[0] || '•');
-  const exp = A.experience.map(e => `<div class="row" style="--a:${e.color[0]};--b:${e.color[1]}"><div class="logo-sq">${initial(e.company)}</div><div><h3>${esc(e.company)}</h3><small>${esc(e.role)}</small></div><span class="when">${e.from === e.to ? esc(e.to) : `${esc(e.from)} to ${esc(e.to)}`}</span></div>
+  const exp = A.experience.map(e => `<div class="row" style="--a:${e.color[0]};--b:${e.color[1]}"><div class="logo-sq">${initial(e.company)}</div><div><h3>${esc(e.company)}</h3><small>${esc(e.role)}</small>${e.url ? `<br><a class="cred" href="${esc(e.url)}"${extAttr(e.url)}>${esc(e.urlLabel || e.url)} ↗</a>` : ''}</div><span class="when">${e.from === e.to ? esc(e.to) : `${esc(e.from)} to ${esc(e.to)}`}</span></div>
     ${e.steps ? `<div class="sub-steps">${e.steps.map(([r, t]) => `<div><b>${esc(r)}</b><span>${esc(t)}</span></div>`).join('')}</div>` : ''}`).join('');
+  const ach = (S.achievements || []).map(a => `<div class="row" style="--a:${a.color[0]};--b:${a.color[1]}"><div class="logo-sq">🏆</div><div><h3>${esc(a.title)}</h3><small>${esc(a.badge)} · ${esc(a.org)} · ${esc(a.project)}</small>${a.url ? `<br><a class="cred" href="${esc(a.url)}"${extAttr(a.url)}>${esc(a.urlLabel || 'View')} ↗</a>` : ''}</div><span class="when">${esc(a.time)}</span></div>`).join('');
   return `${nav()}
   <section id="top"><div class="frame"><div class="inner">
     <div class="hello rv"><div class="ph"><img src="${esc(S.photo)}" alt="${esc(S.fullName)}"></div>
@@ -257,6 +271,7 @@ function about() {
       ${sphere()}</div>
     <p class="bio rv">${esc(A.bio)}</p>
     <div class="panel rv"><h2>Work Experience</h2>${exp}</div>
+    ${ach ? `<div class="panel rv"><h2>Achievements</h2>${ach}</div>` : ''}
     <div class="panel rv"><h2>Education</h2>${A.education.map(e => `<div class="row" style="--a:#b8ffb5;--b:#00530d"><div class="logo-sq">🎓</div><div><h3>${esc(e.title)}</h3><small>${esc(e.place)}</small></div><span class="when">${e.from === e.to ? esc(e.to) : `${esc(e.from)} to ${esc(e.to)}`}</span></div>`).join('')}</div>
     <div class="panel rv"><h2>Certifications &amp; Courses</h2>${A.certs.map((c, i) => `<div class="row" style="--a:${i % 2 ? '#b8ffb5' : '#ffede6'};--b:${i % 2 ? '#00530d' : '#ea6c11'}"><div class="logo-sq">◎</div><div><h3>${esc(c.title)}</h3><small>${esc(c.place)}</small><br><a class="cred" href="${esc(c.url)}" target="_blank" rel="noopener">Show credential ↗</a></div><span class="when">${esc(c.time)}</span></div>`).join('')}</div>
     <div class="panel rv"><h2>Core Skills</h2><div class="skill-acc">${Object.entries(A.skills).map(([g, list], i) => `<details ${i ? '' : 'open'}><summary>${esc(g)}</summary><div class="chips">${list.map(s => `<span>${esc(s)}</span>`).join('')}</div></details>`).join('')}</div></div>
